@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="0.734" timestamp="2025-08-28T14:34:41.409840-07:00" hostname="DESKTOP-KDM0MGE"><testcase classname="tests.test_users_crud" name="test_get_single_user_success" time="0.677" /></testsuite></testsuites>
